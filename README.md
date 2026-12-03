@@ -9,14 +9,14 @@ Public AI Usage Meter Android installer releases. Source code remains in the pri
   "channel": "stable",
   "targets": {
     "android": {
-      "version": "0.2.0",
-      "build": 2,
-      "notes": "두 서비스의 5시간·주간 잔여량을 한눈에 보는 요약 카드와 접을 수 있는 상세 정보, 넓은 화면 두 열 배치를 추가했습니다. 서비스별 모니터링·조회 주기·알림 기준, 로그인 만료 알림, 두 서비스 막대형·한 줄형 위젯, 분석 비교 보기도 추가했습니다.",
-      "page": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/tag/v0.2.0",
+      "version": "0.2.1",
+      "build": 3,
+      "notes": "모니터 시작·중지를 사용량 탭 위쪽으로 옮기고 앱 내 업데이트 다운로드 오류를 고쳤습니다. 0.1.0·0.2.0에서는 설정 > 도움말 > 문제 해결의 릴리스 주소를 열어 APK를 내려받고 기존 앱 위에 한 번 설치하세요.",
+      "page": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/tag/v0.2.1",
       "asset": {
-        "name": "AI-Usage-Meter-v0.2.0.apk",
-        "url": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/download/v0.2.0/AI-Usage-Meter-v0.2.0.apk",
-        "sha256": "aa3cf34b6df6098d79480b34274397c17655c7e6ded1589d00a6b7d18d28752d"
+        "name": "AI-Usage-Meter-v0.2.1.apk",
+        "url": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/download/v0.2.1/AI-Usage-Meter-v0.2.1.apk",
+        "sha256": "f7bd1affd1e979f3e6fac926b82ab5db98a1ce40873a654fbf4a53c324e468f1"
       }
     }
   }
