@@ -9,14 +9,14 @@ Public AI Usage Meter Android installer releases. Source code remains in the pri
   "channel": "stable",
   "targets": {
     "android": {
-      "version": "0.3.2",
-      "build": 6,
-      "notes": "Android 9·10과 일부 Android 13 기기에서 업데이트 다운로드가 ‘다운로드 또는 파일 확인에 실패했습니다’로 멈추던 문제를 고쳤습니다. 이 기기에서 다운로드가 실패하면 릴리스 노트의 APK를 한 번 직접 설치하세요.",
-      "page": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/tag/v0.3.2",
+      "version": "0.3.3",
+      "build": 7,
+      "notes": "Codex나 Claude 중 한 계정만 로그인하면 사용량 탭, 분석 탭, 모니터링 요약, 두 서비스 위젯에 로그인한 계정만 표시합니다. 다른 계정은 설정 > 계정에서 연결합니다.",
+      "page": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/tag/v0.3.3",
       "asset": {
-        "name": "AI-Usage-Meter-v0.3.2.apk",
-        "url": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/download/v0.3.2/AI-Usage-Meter-v0.3.2.apk",
-        "sha256": "b0ebd8226f28ee4da467fef5fb795b5dd4886cd34d3cfe382a157d3a2302d9e1"
+        "name": "AI-Usage-Meter-v0.3.3.apk",
+        "url": "https://github.com/HeesungYang1/ai-usage-meter-releases/releases/download/v0.3.3/AI-Usage-Meter-v0.3.3.apk",
+        "sha256": "7fdb85258242d0089bc49745aee4b33e6b2deb981cdf4e807085b48cf262f82d"
       }
     }
   }
